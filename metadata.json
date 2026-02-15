@@ -1,0 +1,5 @@
+{
+  "name": "Monthly Sales Dashboard",
+  "description": "A visual dashboard analyzing monthly sales trends from CSV data, featuring interactive charts and key performance metrics.",
+  "requestFramePermissions": []
+}
